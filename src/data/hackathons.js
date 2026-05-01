@@ -1,5 +1,17 @@
 export const HACKATHONS = [
   {
+    name: "Equinox Vancouver",
+    site: "https://www.equinoxvancouverhackathon.com/",
+    date: "March 2026",
+    location: "Vancouver, Canada",
+    project: {
+      name: "Blossom",
+      description: "A beautiful focused garden for your productivity. Plant trees and grow your forest while staying away from distractions.",
+      repo: "https://github.com/stickmanned/Blossom",
+      demo: "https://chromewebstore.google.com/detail/blossom/nenigencnjokhofbmogblicfieakgplj"
+    }
+  },
+  {
     name: "Daydream",
     site: "https://daydream.bcydc.ca/",
     date: "September 2025",
