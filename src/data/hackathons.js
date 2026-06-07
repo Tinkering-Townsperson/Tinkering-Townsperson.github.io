@@ -1,9 +1,23 @@
 export const HACKATHONS = [
   {
+    name: "Project Stellar",
+    site: "https://projectstellar.ca",
+    date: "June 2026",
+    location: "Vancouver, Canada",
+    placement: "3rd place",
+    project: {
+      name: "Launchpad3D",
+      description: "A bottle rocket launch tracker which visualizes your launch data.",
+      repo: "https://github.com/Tinkering-Townsperson/Launchpad3D",
+      demo: "https://youtube.com/shorts/ZPmIsMsO89A"
+    }
+  },
+  {
     name: "Equinox Vancouver",
     site: "https://www.equinoxvancouverhackathon.com/",
     date: "March 2026",
     location: "Vancouver, Canada",
+    placement: "2nd place",
     project: {
       name: "Blossom",
       description: "A beautiful focused garden for your productivity. Plant trees and grow your forest while staying away from distractions.",

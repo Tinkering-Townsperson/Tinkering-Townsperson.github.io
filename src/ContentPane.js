@@ -20,13 +20,15 @@ function ProjectItem(props) {
 }
 
 function HackathonItem(props) {
+  let placementText = props.placement ? (<> - <strong>{props.placement}</strong></>) : '';
+
   return (
     <div className='hackathon-item terminal-card'>
       <header><a href={props.site} className='link' target='_blank' rel='noreferrer'>{props.name}</a></header>
       <div>
         <p><strong>Date:</strong> {props.date}</p>
         <p><strong>Location:</strong> {props.location}</p>
-        <p><strong>Project made:</strong> <a href={props.project.repo} className='link' target='_blank' rel='noreferrer'>{props.project.name}</a></p>
+        <p><strong>Project made:</strong> <a href={props.project.repo} className='link' target='_blank' rel='noreferrer'>{props.project.name}</a> {placementText}</p>
         <p><strong>Project demo:</strong> <a href={props.project.demo} className='link' target='_blank' rel='noreferrer'>{props.project.demo}</a></p>
         <p><strong>Project description:</strong> {props.project.description}</p>
       </div>
@@ -81,7 +83,7 @@ function Hackathons() {
       <p>Here is a timeline of all the Hackathons I've participated in.</p>
       <div className='terminal-timeline'>
         {HACKATHONS.map((hackathon) => (
-          <HackathonItem name={hackathon.name} site={hackathon.site} date={hackathon.date} location={hackathon.location} project={hackathon.project} />
+          <HackathonItem name={hackathon.name} site={hackathon.site} date={hackathon.date} location={hackathon.location} placement={hackathon.placement || ''} project={hackathon.project} />
         ))}
       </div>
     </>
