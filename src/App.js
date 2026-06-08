@@ -33,7 +33,7 @@ function Footer(){
         <a href="https://hackclub.enterprise.slack.com/team/U081MDA4T24" target="_blank" rel="noreferrer">
           <i className="fab fa-slack" aria-label="Slack logo" />
         </a>
-        <a href="https://www.linkedin.com/in/paya-maroufi-61847a3b6/" target="_blank" rel="noreferrer">
+        <a href="https://www.linkedin.com/in/paya-maroufi/" target="_blank" rel="noreferrer">
           <i className="fab fa-linkedin" aria-label="LinkedIn logo" />
         </a>
         <a href="https://www.instagram.com/le.papaya/" target="_blank" rel="noreferrer">
