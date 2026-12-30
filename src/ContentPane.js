@@ -42,11 +42,11 @@ function AboutMe() {
       <h2 className='heading'>About Me</h2>
       <p><b>Hey there!</b> I'm Paya Maroufi, a high school student living in Canada with a passion for programming, technology, and music.</p>
       <p>I'm the president of <a href="https://fraser.hackclub.com" className='link' target='_blank' rel='noreferrer'>Fraser Hack Club</a>, a student-run coding club based in Coquitlam, right outside Vancouver, BC. I love organizing <a href="https://fraser.hackclub.com/program/swirl-website-workshop" className='link' target='_blank' rel='noreferrer'>events and workshops</a> to help others learn how to code and build cool projects.</p>
-      <p>In my free time, I play classical guitar, clarinet, and jazz trombone, and I occasionally compose music.</p>
+      <p>In my free time, I play classical guitar, clarinet, and bass trombone, and I occasionally compose music.</p>
       <p>I also play UNDERTALE, and it's by far my favourite game.</p>
 
       <h2 className='heading'>Recent Endeavours</h2>
-      <p>I organized and ran <a href='https://campfire.hackclub.com/vancouver' className='link' target='_blank' rel='noreferrer'>Campfire Vancouver</a>, a 2-day hackathon for <b>over 70</b> high schoolers in Vancouver.</p>
+      <p>I organized and ran <a href='https://campfire.hackclub.com/vancouver' className='link' target='_blank' rel='noreferrer'>Campfire Vancouver</a> and <a href='https://haven.hackclub.com/vancouver' className='link' target='_blank' rel='noreferrer'>Haven Vancouver</a>, both 2-day hackathon for <b>over 70 and 80</b> high schoolers (respectively) in Vancouver.</p>
     </>
   );
 }
