@@ -1,5 +1,29 @@
 export const HACKATHONS = [
   {
+    name: "StormHacks 2026",
+    site: "https://www.stormhacks.com",
+    date: "October 2026",
+    location: "Vancouver, Canada",
+    project: {
+      name: "FoodFindr",
+      description: "List ingredients you have, and find recipes that incorporate them. Lacking ingredients you need? Find where to purchase them for the cheapest price close by!",
+      repo: "https://github.com/Tinkering-Townsperson/FoodFindr",
+      demo: "https://www.youtube.com/watch?v=c-ssOSyGnCQ"
+    }
+  },
+  {
+    name: "Horizons Polaris",
+    site: "https://horizons.hackclub.com/polaris",
+    date: "August 2026",
+    location: "Toronto, Canada",
+    project: {
+      name: "OrbitFinder",
+      description: "A matchmaker for lonely planets.",
+      repo: "https://github.com/Tinkering-Townsperson/OrbitFinder",
+      demo: "https://orbit-finder.vercel.app"
+    }
+  },
+  {
     name: "Project Stellar",
     site: "https://projectstellar.ca",
     date: "June 2026",
@@ -26,7 +50,7 @@ export const HACKATHONS = [
     }
   },
   {
-    name: "Daydream",
+    name: "Daydream Vancouver",
     site: "https://daydream.bcydc.ca/",
     date: "September 2025",
     location: "Vancouver, Canada",
