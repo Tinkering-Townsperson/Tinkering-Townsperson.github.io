@@ -40,7 +40,7 @@ function Footer(){
           <i className="fab fa-instagram" aria-label="Instagram logo" />
         </a>
       </div>
-      <p className="copyright">&copy; 2025 Paya Maroufi [<a href="https://github.com/Tinkering-Townsperson/Tinkering-Townsperson.github.io" className="link" target="_blank" rel="noreferrer">repo</a> - commit <a href={latestCommit.html_url} className="underline hover:decoration-wavy" target="_blank" rel="noopenner noreferrer">{latestCommit.hash}</a> on {latestCommit.date}]</p>
+      <p className="copyright">&copy; 2026 Paya Maroufi [<a href="https://github.com/Tinkering-Townsperson/Tinkering-Townsperson.github.io" className="link" target="_blank" rel="noreferrer">repo</a> - commit <a href={latestCommit.html_url} className="underline hover:decoration-wavy" target="_blank" rel="noopenner noreferrer">{latestCommit.hash}</a> on {latestCommit.date}]</p>
     </footer>
   )
 }
